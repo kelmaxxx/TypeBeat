@@ -1,0 +1,20 @@
+# Never commit copyrighted media or your own work files
+*.mp3
+*.wav
+*.m4a
+*.mp4
+*.mov
+lyrics.txt
+song.*
+ref/
+cek.jpg
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+# Build / dependencies
+node_modules/
+out/
+*.log
+.DS_Store
