@@ -1,0 +1,10 @@
+{
+  "note": "Original example lines written for this repo, not from a real song.",
+  "function": "async function nightDrive() {",
+  "pairs": [
+    { "lyric": "what if I wait", "code": "  if (what.happens(when, i.wait));" },
+    { "lyric": "and the night comes back", "code": "  await the.night(\"comes back\");" },
+    { "lyric": "I still remember you", "code": "  return i.still(remember, you);" }
+  ],
+  "closing": "}"
+}

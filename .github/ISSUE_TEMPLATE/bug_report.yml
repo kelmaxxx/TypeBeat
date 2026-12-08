@@ -1,0 +1,21 @@
+name: Bug report
+description: Something in the video looks wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What looks wrong?
+      description: For example text too small, gutter pinned to the screen, clipped edges.
+    validations:
+      required: true
+  - type: textarea
+    id: frames
+    attributes:
+      label: Attach a frame or cek.jpg
+      description: Do not attach copyrighted songs or lyrics.
+  - type: input
+    id: env
+    attributes:
+      label: Agent and OS
+      placeholder: Claude / opencode, Codespaces, Ubuntu
